@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ title }}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="/home">Home</a></li>
+                <li><a href="/template">Template</a></li>
+                <li><a href="/about">Sobre</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container">
+            <h1>{{ title }}</h1>
+            <p>{{ description }}</p>
+            
+            <div class="card">
+                <h2>Informações</h2>
+                <p>Este template está recebendo dados dinâmicos do Flask:</p>
+                <ul>
+                    <li><strong>Título:</strong> {{ title }}</li>
+                    <li><strong>Ano:</strong> {{ year }}</li>
+                    <li><strong>Descrição:</strong> {{ description }}</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h2>Tecnologias Utilizadas</h2>
+                <ul>
+                    <li>Flask (Python)</li>
+                    <li>Jinja2 Templates</li>
+                    <li>HTML5 & CSS3</li>
+                    <li>Desenvolvimento Web</li>
+                </ul>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; {{ year }} Meu Projeto Flask</p>
+    </footer>
+</body>
+</html>

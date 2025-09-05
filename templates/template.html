@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página Inicial</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="/home">Home</a></li>
+                <li><a href="/template">Template</a></li>
+                <li><a href="/about">Sobre</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container">
+            <h1>Template</h1>
+            <p>Esta é uma página renderizada através de um template estático.</p>
+            
+            <div class="card">
+                <h2>Recursos</h2>
+                <ul>
+                    <li>Templates Jinja2</li>
+                    <li>Arquivos estáticos (CSS, JS)</li>
+                    <li>Roteamento dinâmico</li>
+                    <li>Desenvolvimento rápido</li>
+                </ul>
+            </div>
+            
+            <div class="card">
+                <h2>Como usar</h2>
+                <p>1. Crie seus templates na pasta <code>templates/</code></p>
+                <p>2. Adicione arquivos CSS/JS na pasta <code>static/</code></p>
+                <p>3. Use <code>render_template()</code> nas suas rotas</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Meu Projeto Flask</p>
+    </footer>
+</body>
+</html>
